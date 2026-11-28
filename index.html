@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shannon Lee Portfolio</title>
+<meta name="description" content="Shannon Lee&#39;s Portfolio (2026). Working in live entertainment and film &amp; visual media.">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="Shannon Lee Portfolio">
+<meta property="og:description" content="Shannon Lee&#39;s Portfolio (2026). Working in live entertainment and film &amp; visual media.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shonoe.github.io/">
+<link rel="canonical" href="https://shonoe.github.io/">
+<link rel="preload" href="/assets/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="expect" href="#tabs-ready" blocking="render">
+<style>:root{--tone:#44ad8f;--tone-fg:#121212}</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-theme="dark">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="wordmark" href="/" aria-label="Shannon Lee, home">Shannon Lee</a>
+  <nav class="tabs" aria-label="Main" data-on="dark">
+    <span class="tabs__marker" aria-hidden="true"></span>
+    <ul class="tabs__list">
+      <li><a href="/" aria-current="page">Portfolio</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/thoughts/">Thoughts</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<script>
+/* Places the marker behind the current link before the page first paints. */
+(function () {
+  var tabs = document.querySelector(".tabs");
+  if (!tabs) return;
+  var marker = tabs.querySelector(".tabs__marker");
+  var links = tabs.querySelectorAll("a");
+  function current() { return tabs.querySelector('[aria-current="page"]'); }
+  function place(link) {
+    for (var i = 0; i < links.length; i++) links[i].classList.toggle("is-marked", links[i] === link);
+    if (!link) { marker.style.opacity = "0"; return; }
+    var a = link.getBoundingClientRect(), p = tabs.getBoundingClientRect();
+    marker.style.width = a.width + "px";
+    marker.style.transform = "translateX(" + (a.left - p.left) + "px)";
+    marker.style.opacity = "1";
+  }
+  function reset() { place(current()); }
+  reset();
+  requestAnimationFrame(function () { tabs.classList.add("is-ready"); });
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener("mouseenter", function () { place(this); });
+    links[i].addEventListener("focus", function () { place(this); });
+    links[i].addEventListener("blur", reset);
+  }
+  tabs.addEventListener("mouseleave", reset);
+  window.addEventListener("resize", reset);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reset);
+  window.tabsReset = reset;
+})();
+</script>
+<span id="tabs-ready" hidden=""></span>
+
+<main id="main" data-surface="dark">
+<section class="hero wrap">
+  <h1 class="display">Selected film and video work</h1>
+</section>
+
+<section class="wrap" aria-label="Projects">
+  <div class="grid">
+    <a class="card card--lead" href="/work/sample-short-film/">
+  <div class="card__media">
+    <picture><source type="image/webp" srcset="/img/F3Aks6vLwa-640.webp 640w, /img/F3Aks6vLwa-1280.webp 1280w, /img/F3Aks6vLwa-1920.webp 1920w" sizes="100vw"><img loading="eager" decoding="async" src="/img/F3Aks6vLwa-640.jpeg" alt="" fetchpriority="high" width="1920" height="1281" srcset="/img/F3Aks6vLwa-640.jpeg 640w, /img/F3Aks6vLwa-1280.jpeg 1280w, /img/F3Aks6vLwa-1920.jpeg 1920w" sizes="100vw"></picture>
+  </div>
+  <h2 class="card__title"><span class="card__name">AB Tech Fall Concert Documentary,</span> <span class="card__tag">Self-produced documentary. First 5 minutes.</span></h2>
+</a>
+
+    <a class="card" href="/work/sample-commercial/">
+  <div class="card__media">
+    <div class="plate" style="--plate-bg:#e7e2d8;--plate-fg:#121212" aria-hidden="true"><span>Sample commercial</span></div>
+  </div>
+  <h2 class="card__title"><span class="card__name">Sample commercial,</span> <span class="card__tag">Production manager. Thirty-second spot.</span></h2>
+</a>
+
+    <a class="card" href="/work/sample-music-video/">
+  <div class="card__media">
+    <div class="plate" style="--plate-bg:#1d2a4d;--plate-fg:#e7ecf8" aria-hidden="true"><span>Sample music video</span></div>
+  </div>
+  <h2 class="card__title"><span class="card__name">Sample music video,</span> <span class="card__tag">Producer. Shot over two nights.</span></h2>
+</a>
+
+    <a class="card" href="/work/sample-documentary/">
+  <div class="card__media">
+    <div class="plate" style="--plate-bg:#1f3b2f;--plate-fg:#e8f1ea" aria-hidden="true"><span>Sample documentary</span></div>
+  </div>
+  <h2 class="card__title"><span class="card__name">Sample documentary,</span> <span class="card__tag">Line producer. Feature documentary.</span></h2>
+</a>
+
+    <a class="card" href="/work/sample-branded-film/">
+  <div class="card__media">
+    <div class="plate" style="--plate-bg:#c99a2e;--plate-fg:#121212" aria-hidden="true"><span>Sample branded film</span></div>
+  </div>
+  <h2 class="card__title"><span class="card__name">Sample branded film,</span> <span class="card__tag">Producer. Three-part series.</span></h2>
+</a>
+
+    <a class="card" href="/work/sample-feature/">
+  <div class="card__media">
+    <div class="plate" style="--plate-bg:#1f1f1f;--plate-fg:#ffffff" aria-hidden="true"><span>Sample feature</span></div>
+  </div>
+  <h2 class="card__title"><span class="card__name">Sample feature,</span> <span class="card__tag">Production coordinator. Independent feature.</span></h2>
+</a>
+
+    <a class="card" href="/work/sample-fashion-film/">
+  <div class="card__media">
+    <div class="plate" style="--plate-bg:#e7e2d8;--plate-fg:#121212" aria-hidden="true"><span>Sample fashion film</span></div>
+  </div>
+  <h2 class="card__title"><span class="card__name">Sample fashion film,</span> <span class="card__tag">Producer. Shot on 16mm.</span></h2>
+</a>
+
+  </div>
+</section>
+
+<section class="cta wrap">
+  <p class="statement">Have a project in mind? <a href="/contact/">Get in touch</a>.</p>
+</section>
+
+</main>
+
+<footer class="foot" data-surface="light">
+  <div class="wrap foot__grid">
+    <div class="foot__place"><p>Los Angeles, CA / Pittsburgh, PA</p>
+    </div>
+    <div class="foot__col">
+      <p class="foot__soft">Get in touch!</p><p><a href="mailto:shonoeee@gmail.com, shannon4@andrew.cmu.edu">shonoeee@gmail.com, shannon4@andrew.cmu.edu</a></p>
+    </div>
+    <ul class="foot__col foot__links">
+      <li><a href="https://www.linkedin.com/in/shannonyehrimlee/" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://cmu.joinhandshake.com/profiles/shannonlee" rel="noopener">Handshake</a></li>
+    </ul>
+  </div>
+  <div class="wrap foot__meta">
+    <span>©2026 Shannon Lee</span>
+    <a href="#main">Back to top</a>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js" defer=""></script>
+</body>
+</html>

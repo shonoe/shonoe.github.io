@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Shannon Lee Portfolio</title>
+<meta name="description" content="Shannon Lee&#39;s Portfolio (2026). Working in live entertainment and film &amp; visual media.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="About">
+<meta property="og:description" content="Shannon Lee&#39;s Portfolio (2026). Working in live entertainment and film &amp; visual media.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shonoe.github.io/about/">
+<link rel="canonical" href="https://shonoe.github.io/about/">
+<link rel="preload" href="/assets/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="expect" href="#tabs-ready" blocking="render">
+<style>:root{--tone:#44ad8f;--tone-fg:#121212}</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-theme="light">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="wordmark" href="/" aria-label="Shannon Lee, home">Shannon Lee</a>
+  <nav class="tabs" aria-label="Main" data-on="light">
+    <span class="tabs__marker" aria-hidden="true"></span>
+    <ul class="tabs__list">
+      <li><a href="/">Portfolio</a></li>
+      <li><a href="/about/" aria-current="page">About</a></li>
+      <li><a href="/thoughts/">Thoughts</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<script>
+/* Places the marker behind the current link before the page first paints. */
+(function () {
+  var tabs = document.querySelector(".tabs");
+  if (!tabs) return;
+  var marker = tabs.querySelector(".tabs__marker");
+  var links = tabs.querySelectorAll("a");
+  function current() { return tabs.querySelector('[aria-current="page"]'); }
+  function place(link) {
+    for (var i = 0; i < links.length; i++) links[i].classList.toggle("is-marked", links[i] === link);
+    if (!link) { marker.style.opacity = "0"; return; }
+    var a = link.getBoundingClientRect(), p = tabs.getBoundingClientRect();
+    marker.style.width = a.width + "px";
+    marker.style.transform = "translateX(" + (a.left - p.left) + "px)";
+    marker.style.opacity = "1";
+  }
+  function reset() { place(current()); }
+  reset();
+  requestAnimationFrame(function () { tabs.classList.add("is-ready"); });
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener("mouseenter", function () { place(this); });
+    links[i].addEventListener("focus", function () { place(this); });
+    links[i].addEventListener("blur", reset);
+  }
+  tabs.addEventListener("mouseleave", reset);
+  window.addEventListener("resize", reset);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reset);
+  window.tabsReset = reset;
+})();
+</script>
+<span id="tabs-ready" hidden=""></span>
+
+<main id="main" data-surface="light">
+<section class="hero wrap">
+  <h1 class="display">About Shannon</h1>
+</section>
+<section class="wrap intro">
+  <p class="statement statement--intro">A short introduction goes here. Say who you are, what you make, and the kind of projects you want to be called for.</p>
+</section>
+<section class="split wrap">
+  <h2 class="split__label">Background</h2>
+  <div class="split__body prose"><p>Placeholder text. Where you trained, where you have worked, and what you have learned along the way.</p>
+<p>A second paragraph can go here. Keep each one short so it reads easily on a phone.</p>
+</div>
+</section>
+<section class="split wrap">
+  <h2 class="split__label">What I do</h2>
+  <div class="split__body prose"><p>Placeholder text. The roles you take on a production, from development and budgeting through the shoot and delivery.</p>
+</div>
+</section>
+<section class="split wrap">
+  <h2 class="split__label">Selected credits</h2>
+  <ul class="split__body credits">
+    <li><span class="credits__year">2026</span><span class="credits__title">Production title</span><span class="credits__role">Role</span></li>
+    <li><span class="credits__year">2025</span><span class="credits__title">Production title</span><span class="credits__role">Role</span></li>
+    <li><span class="credits__year">2025</span><span class="credits__title">Production title</span><span class="credits__role">Role</span></li>
+    <li><span class="credits__year">2024</span><span class="credits__title">Production title</span><span class="credits__role">Role</span></li>
+  </ul>
+</section>
+
+<section class="cta wrap">
+  <p class="statement">Have a project in mind? <a href="/contact/">Get in touch</a>.</p>
+</section>
+
+</main>
+
+<footer class="foot" data-surface="light">
+  <div class="wrap foot__grid">
+    <div class="foot__place"><p>Los Angeles, CA / Pittsburgh, PA</p>
+    </div>
+    <div class="foot__col">
+      <p class="foot__soft">Get in touch!</p><p><a href="mailto:shonoeee@gmail.com, shannon4@andrew.cmu.edu">shonoeee@gmail.com, shannon4@andrew.cmu.edu</a></p>
+    </div>
+    <ul class="foot__col foot__links">
+      <li><a href="https://www.linkedin.com/in/shannonyehrimlee/" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://cmu.joinhandshake.com/profiles/shannonlee" rel="noopener">Handshake</a></li>
+    </ul>
+  </div>
+  <div class="wrap foot__meta">
+    <span>©2026 Shannon Lee</span>
+    <a href="#main">Back to top</a>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js" defer=""></script>
+</body>
+</html>

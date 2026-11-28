@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AB Tech Fall Concert Documentary | Shannon Lee Portfolio</title>
+<meta name="description" content="Self-produced documentary. First 5 minutes.">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="AB Tech Fall Concert Documentary">
+<meta property="og:description" content="Self-produced documentary. First 5 minutes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shonoe.github.io/work/sample-short-film/">
+<link rel="canonical" href="https://shonoe.github.io/work/sample-short-film/">
+<meta property="og:image" content="https://shonoe.github.io/media/abtechdoc3.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="expect" href="#tabs-ready" blocking="render">
+<style>:root{--tone:#44ad8f;--tone-fg:#121212}</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-theme="dark">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="wordmark" href="/" aria-label="Shannon Lee, home">Shannon Lee</a>
+  <nav class="tabs" aria-label="Main" data-on="dark">
+    <span class="tabs__marker" aria-hidden="true"></span>
+    <ul class="tabs__list">
+      <li><a href="/" aria-current="page">Portfolio</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/thoughts/">Thoughts</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<script>
+/* Places the marker behind the current link before the page first paints. */
+(function () {
+  var tabs = document.querySelector(".tabs");
+  if (!tabs) return;
+  var marker = tabs.querySelector(".tabs__marker");
+  var links = tabs.querySelectorAll("a");
+  function current() { return tabs.querySelector('[aria-current="page"]'); }
+  function place(link) {
+    for (var i = 0; i < links.length; i++) links[i].classList.toggle("is-marked", links[i] === link);
+    if (!link) { marker.style.opacity = "0"; return; }
+    var a = link.getBoundingClientRect(), p = tabs.getBoundingClientRect();
+    marker.style.width = a.width + "px";
+    marker.style.transform = "translateX(" + (a.left - p.left) + "px)";
+    marker.style.opacity = "1";
+  }
+  function reset() { place(current()); }
+  reset();
+  requestAnimationFrame(function () { tabs.classList.add("is-ready"); });
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener("mouseenter", function () { place(this); });
+    links[i].addEventListener("focus", function () { place(this); });
+    links[i].addEventListener("blur", reset);
+  }
+  tabs.addEventListener("mouseleave", reset);
+  window.addEventListener("resize", reset);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reset);
+  window.tabsReset = reset;
+})();
+</script>
+<span id="tabs-ready" hidden=""></span>
+
+<main id="main" data-surface="dark">
+<article>
+  <header class="hero wrap">
+    <h1 class="display">AB Tech Fall Concert Documentary</h1><p class="lead muted hero__sub">Self-produced documentary. First 5 minutes.</p>
+  </header>
+
+  <div class="wrap">
+    <div class="frame">
+      <picture><source type="image/webp" srcset="/img/F3Aks6vLwa-640.webp 640w, /img/F3Aks6vLwa-1280.webp 1280w, /img/F3Aks6vLwa-1920.webp 1920w" sizes="100vw"><img loading="eager" decoding="async" src="/img/F3Aks6vLwa-640.jpeg" alt="" fetchpriority="high" width="1920" height="1281" srcset="/img/F3Aks6vLwa-640.jpeg 640w, /img/F3Aks6vLwa-1280.jpeg 1280w, /img/F3Aks6vLwa-1920.jpeg 1920w" sizes="100vw"></picture>
+    </div>
+  </div>
+  <section class="split wrap">
+    <h2 class="split__label">About the project</h2>
+    <div class="split__body prose"><p>Placeholder text. Two or three sentences about the project: what it is, who it was for, and what you were responsible for.</p>
+<p>A second paragraph can cover the shoot itself, the team, or where the film has screened.</p>
+</div>
+  </section>
+  <section class="split wrap">
+    <h2 class="split__label">Credits</h2>
+    <dl class="split__body pairs"><div><dt>Year</dt><dd>2024</dd></div><div><dt>Format</dt><dd>Documentary</dd></div>
+    </dl>
+  </section>
+  <section class="wrap stills" aria-label="Stills">
+    <div class="stills__item"><picture><source type="image/webp" srcset="/img/bBUShO1pzu-640.webp 640w, /img/bBUShO1pzu-1280.webp 1280w, /img/bBUShO1pzu-1920.webp 1920w" sizes="(min-width: 640px) 50vw, 100vw"><img loading="lazy" decoding="async" src="/img/bBUShO1pzu-640.jpeg" alt="" width="1920" height="1281" srcset="/img/bBUShO1pzu-640.jpeg 640w, /img/bBUShO1pzu-1280.jpeg 1280w, /img/bBUShO1pzu-1920.jpeg 1920w" sizes="(min-width: 640px) 50vw, 100vw"></picture></div>
+    <div class="stills__item"><picture><source type="image/webp" srcset="/img/WfF5O3Qqzz-640.webp 640w, /img/WfF5O3Qqzz-1280.webp 1280w, /img/WfF5O3Qqzz-1920.webp 1920w" sizes="(min-width: 640px) 50vw, 100vw"><img loading="lazy" decoding="async" src="/img/WfF5O3Qqzz-640.jpeg" alt="" width="1920" height="1281" srcset="/img/WfF5O3Qqzz-640.jpeg 640w, /img/WfF5O3Qqzz-1280.jpeg 1280w, /img/WfF5O3Qqzz-1920.jpeg 1920w" sizes="(min-width: 640px) 50vw, 100vw"></picture></div>
+  </section>
+  <nav class="cta wrap" aria-label="More work">
+    <p class="statement">Next, <a href="/work/sample-commercial/">Sample commercial</a>.</p>
+  </nav>
+</article>
+
+</main>
+
+<footer class="foot" data-surface="light">
+  <div class="wrap foot__grid">
+    <div class="foot__place"><p>Los Angeles, CA / Pittsburgh, PA</p>
+    </div>
+    <div class="foot__col">
+      <p class="foot__soft">Get in touch!</p><p><a href="mailto:shonoeee@gmail.com, shannon4@andrew.cmu.edu">shonoeee@gmail.com, shannon4@andrew.cmu.edu</a></p>
+    </div>
+    <ul class="foot__col foot__links">
+      <li><a href="https://www.linkedin.com/in/shannonyehrimlee/" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://cmu.joinhandshake.com/profiles/shannonlee" rel="noopener">Handshake</a></li>
+    </ul>
+  </div>
+  <div class="wrap foot__meta">
+    <span>©2026 Shannon Lee</span>
+    <a href="#main">Back to top</a>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js" defer=""></script>
+</body>
+</html>
